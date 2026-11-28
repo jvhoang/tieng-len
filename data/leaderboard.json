@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T20:31:44.677Z",
+  "generatedAt": "2026-11-28T20:41:47.524Z",
   "issueCount": 1944,
   "gameCount": 1944,
   "newestIssue": {
-    "number": 1947,
-    "createdAt": "2026-11-26T03:41:32Z",
-    "title": "playlog | @Yoycie | 2p | ai-win | v1.0-sh-L2s444 | 2026-11-26T03:39:15 | g_mwx06jyr_9xxn7os2"
+    "number": 1948,
+    "createdAt": "2026-11-28T20:31:31Z",
+    "title": "playlog | @Kap | 4p | ai-win | v1.0-sh-L2s444 | 2026-11-28T17:24:08 | g_mx0ofws6_r1dz785u"
   },
   "rows": [
     {
@@ -60,22 +60,22 @@
       "numPlayers": 2,
       "aiBuildId": "v1.0-sh-L2s444",
       "aiBuildLabel": "L2s444 dual champion (PAIR 0436 FL control VALUE) product ship",
-      "games": 561,
-      "wins": 236,
+      "games": 560,
+      "wins": 235,
       "losses": 325,
-      "placementSum": 886,
-      "placementCount": 561,
+      "placementSum": 885,
+      "placementCount": 560,
       "placeCounts": {
-        "1": 236,
+        "1": 235,
         "2": 325,
         "3": 0,
         "4": 0
       },
       "lastPlayed": "2026-10-10T01:42:19.838Z",
-      "winRate": 0.4206773618538324,
-      "winRateLo": 0.3805007969247929,
-      "winRateHi": 0.4619329048422157,
-      "avgPlacement": 1.5793226381461676
+      "winRate": 0.41964285714285715,
+      "winRateLo": 0.3794519181473949,
+      "winRateHi": 0.46092878451803454,
+      "avgPlacement": 1.5803571428571428
     },
     {
       "username": "Jeannie",
