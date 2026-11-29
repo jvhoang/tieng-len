@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T06:03:58.530Z",
-  "issueCount": 1944,
-  "gameCount": 1944,
+  "generatedAt": "2026-11-29T06:23:39.551Z",
+  "issueCount": 1945,
+  "gameCount": 1945,
   "newestIssue": {
     "number": 1948,
     "createdAt": "2026-11-28T20:31:31Z",
@@ -37,22 +37,22 @@
       "numPlayers": 2,
       "aiBuildId": "v1.0-sh-L2s444",
       "aiBuildLabel": "L2s444 dual champion (PAIR 0436 FL control VALUE) product ship",
-      "games": 581,
-      "wins": 258,
+      "games": 582,
+      "wins": 259,
       "losses": 323,
-      "placementSum": 904,
-      "placementCount": 581,
+      "placementSum": 905,
+      "placementCount": 582,
       "placeCounts": {
-        "1": 258,
+        "1": 259,
         "2": 323,
         "3": 0,
         "4": 0
       },
       "lastPlayed": "2026-11-26T03:39:15.778Z",
-      "winRate": 0.4440619621342513,
-      "winRateLo": 0.40415862120388474,
-      "winRateHi": 0.48470017406649263,
-      "avgPlacement": 1.5559380378657488
+      "winRate": 0.44501718213058417,
+      "winRateLo": 0.4051327615810194,
+      "winRateHi": 0.48562269177019357,
+      "avgPlacement": 1.5549828178694158
     },
     {
       "username": "Yoyolyang",
@@ -292,7 +292,7 @@
     "modeFilter": "all",
     "onlyGrandmaster": true,
     "latestAiOnly": true,
-    "totalGamesScanned": 1944,
+    "totalGamesScanned": 1945,
     "rankBy": "mixed"
   }
 }
