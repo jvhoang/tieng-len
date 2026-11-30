@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T13:26:43.798Z",
-  "issueCount": 1946,
-  "gameCount": 1946,
+  "generatedAt": "2026-11-30T16:51:51.834Z",
+  "issueCount": 1951,
+  "gameCount": 1951,
   "newestIssue": {
-    "number": 1949,
-    "createdAt": "2026-11-29T06:23:26Z",
-    "title": "playlog | @corona | 2p | forfeit | v1.0-sh-L2s444 | 2026-11-29T06:18:34 | g_mx1g76yb_8uevanw8"
+    "number": 1952,
+    "createdAt": "2026-11-30T16:33:33Z",
+    "title": "playlog | @Dung | 4p | forfeit | v1.0-sh-L2s444 | 2026-11-30T13:35:48 | g_mx3b0l7x_uym6g602"
   },
   "rows": [
     {
@@ -37,22 +37,22 @@
       "numPlayers": 2,
       "aiBuildId": "v1.0-sh-L2s444",
       "aiBuildLabel": "L2s444 dual champion (PAIR 0436 FL control VALUE) product ship",
-      "games": 581,
-      "wins": 258,
+      "games": 582,
+      "wins": 259,
       "losses": 323,
-      "placementSum": 904,
-      "placementCount": 581,
+      "placementSum": 905,
+      "placementCount": 582,
       "placeCounts": {
-        "1": 258,
+        "1": 259,
         "2": 323,
         "3": 0,
         "4": 0
       },
       "lastPlayed": "2026-11-26T03:39:15.778Z",
-      "winRate": 0.4440619621342513,
-      "winRateLo": 0.40415862120388474,
-      "winRateHi": 0.48470017406649263,
-      "avgPlacement": 1.5559380378657488
+      "winRate": 0.44501718213058417,
+      "winRateLo": 0.4051327615810194,
+      "winRateHi": 0.48562269177019357,
+      "avgPlacement": 1.5549828178694158
     },
     {
       "username": "Yoyolyang",
@@ -60,22 +60,22 @@
       "numPlayers": 2,
       "aiBuildId": "v1.0-sh-L2s444",
       "aiBuildLabel": "L2s444 dual champion (PAIR 0436 FL control VALUE) product ship",
-      "games": 561,
-      "wins": 235,
+      "games": 562,
+      "wins": 236,
       "losses": 326,
-      "placementSum": 887,
-      "placementCount": 561,
+      "placementSum": 888,
+      "placementCount": 562,
       "placeCounts": {
-        "1": 235,
+        "1": 236,
         "2": 326,
         "3": 0,
         "4": 0
       },
       "lastPlayed": "2026-10-10T01:42:19.838Z",
-      "winRate": 0.41889483065953653,
-      "winRateLo": 0.3787541175274087,
-      "winRateHi": 0.4601387685489709,
-      "avgPlacement": 1.5811051693404634
+      "winRate": 0.4199288256227758,
+      "winRateLo": 0.3798022794744137,
+      "winRateHi": 0.46114260686833664,
+      "avgPlacement": 1.5800711743772242
     },
     {
       "username": "Jeannie",
@@ -292,7 +292,7 @@
     "modeFilter": "all",
     "onlyGrandmaster": true,
     "latestAiOnly": true,
-    "totalGamesScanned": 1946,
+    "totalGamesScanned": 1951,
     "rankBy": "mixed"
   }
 }
