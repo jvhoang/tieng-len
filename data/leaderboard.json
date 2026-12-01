@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T23:42:18.293Z",
+  "generatedAt": "2026-12-01T23:52:08.197Z",
   "issueCount": 1952,
   "gameCount": 1952,
   "newestIssue": {
-    "number": 1955,
-    "createdAt": "2026-11-30T16:51:34Z",
-    "title": "playlog | @Dung | 4p | human-win | v1.0-sh-L2s444 | 2026-11-30T13:46:48 | g_mx3bmexq_hkk24wt6"
+    "number": 1956,
+    "createdAt": "2026-12-01T23:42:02Z",
+    "title": "playlog | @Yellowdragon | 2p | ai-win | v1.0-sh-L2s444 | 2026-12-01T23:39:46 | g_mx5c85np_9vgwycyl"
   },
   "rows": [
     {
@@ -60,22 +60,22 @@
       "numPlayers": 2,
       "aiBuildId": "v1.0-sh-L2s444",
       "aiBuildLabel": "L2s444 dual champion (PAIR 0436 FL control VALUE) product ship",
-      "games": 561,
+      "games": 560,
       "wins": 235,
-      "losses": 326,
-      "placementSum": 887,
-      "placementCount": 561,
+      "losses": 325,
+      "placementSum": 885,
+      "placementCount": 560,
       "placeCounts": {
         "1": 235,
-        "2": 326,
+        "2": 325,
         "3": 0,
         "4": 0
       },
       "lastPlayed": "2026-10-10T01:42:19.838Z",
-      "winRate": 0.41889483065953653,
-      "winRateLo": 0.3787541175274087,
-      "winRateHi": 0.4601387685489709,
-      "avgPlacement": 1.5811051693404634
+      "winRate": 0.41964285714285715,
+      "winRateLo": 0.3794519181473949,
+      "winRateHi": 0.46092878451803454,
+      "avgPlacement": 1.5803571428571428
     },
     {
       "username": "Jeannie",
@@ -198,22 +198,22 @@
       "numPlayers": 2,
       "aiBuildId": "v1.0-sh-L2s444",
       "aiBuildLabel": "L2s444 dual champion (PAIR 0436 FL control VALUE) product ship",
-      "games": 12,
+      "games": 13,
       "wins": 3,
-      "losses": 9,
-      "placementSum": 21,
-      "placementCount": 12,
+      "losses": 10,
+      "placementSum": 23,
+      "placementCount": 13,
       "placeCounts": {
         "1": 3,
-        "2": 9,
+        "2": 10,
         "3": 0,
         "4": 0
       },
-      "lastPlayed": "2026-09-13T18:37:41.076Z",
-      "winRate": 0.25,
-      "winRateLo": 0.08894003962896138,
-      "winRateHi": 0.53231033912066,
-      "avgPlacement": 1.75
+      "lastPlayed": "2026-12-01T23:39:46.854Z",
+      "winRate": 0.23076923076923078,
+      "winRateLo": 0.08179379092465708,
+      "winRateHi": 0.5025687399512693,
+      "avgPlacement": 1.7692307692307692
     },
     {
       "username": "Jeannie",
